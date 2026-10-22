@@ -1,0 +1,14 @@
+{
+  "name": "Llamarinë Punues Doni",
+  "short_name": "Doni",
+  "description": "Punime dhe montim i llamarinës, paneleve sanduiç dhe ulluqeve metalike në Kosovë.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f4f3ef",
+  "theme_color": "#16191e",
+  "lang": "sq",
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

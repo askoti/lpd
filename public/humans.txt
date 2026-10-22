@@ -1,0 +1,9 @@
+/* BUSINESS */
+Name: Llamarinë Punues Doni
+Location: Podujevë, Kosovë
+Phone: +383 44 636 753 / +383 46 150 933
+Website: https://llamarinepunuesdoni.com
+
+/* SITE */
+Language: Albanian (sq)
+Components: Next.js, React, TypeScript, Tailwind CSS
