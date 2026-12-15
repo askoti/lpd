@@ -56,9 +56,17 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <p className="container-x py-6 text-sm">
-          © {new Date().getFullYear()} {SITE.name}
-        </p>
+        <div className="container-x flex flex-wrap justify-between gap-x-6 gap-y-2 py-6 text-sm">
+          <p>
+            © {new Date().getFullYear()} {SITE.name}
+          </p>
+          <p>
+            Powered by{" "}
+            <a href="https://gjethe.com" target="_blank" rel="noopener" className="font-semibold text-white hover:underline">
+              Gjethe
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   );
